@@ -6,8 +6,8 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    # Daily at 06:17. Fields: minute hour day-of-month month day-of-week
-    - cron: '55 19 * * *'
+    # Daily: fields: minute hour day-of-month month day-of-week
+    - cron: '00 21 * * *'
       timezone: 'Europe/Berlin'
 
 permissions:
