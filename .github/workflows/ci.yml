@@ -2,9 +2,13 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [schedule-tests]
   pull_request:
   workflow_dispatch:
+  schedule:
+    # Daily at 06:17. Fields: minute hour day-of-month month day-of-week
+    - cron: '28 12 * * *'
+      timezone: 'Europe/Berlin'
 
 permissions:
   contents: read
