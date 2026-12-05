@@ -16,5 +16,5 @@ test('counts button clicks', async ({ page }) => {
   const button = page.getByRole('button')
   await button.click()
   await button.click()
-  await expect(button).toHaveText('Clicked 3 times')
+  await expect(button).toHaveText('Clicked 2 times')
 })
