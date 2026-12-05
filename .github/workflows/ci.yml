@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   schedule:
     # Daily at 06:17. Fields: minute hour day-of-month month day-of-week
-    - cron: '28 12 * * *'
+    - cron: '40 12 * * *'
       timezone: 'Europe/Berlin'
 
 permissions:
