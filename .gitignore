@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+test-results/
+playwright-report/
+frontend/src-tauri/gen/
+.idea/
+.claude/settings.local.json
